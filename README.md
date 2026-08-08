@@ -1,4 +1,4 @@
-readme_content = """# YouTube Comment Sentiment & Toxicity Classifier
+# YouTube Comment Sentiment & Toxicity Classifier 
 
 A Python-based data mining pipeline designed to scrape comments from YouTube videos, classify them into domain-specific categories using a pre-trained Zero-Shot Transformer model, and export structured results for downstream text mining and content analysis.
 
